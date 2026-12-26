@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Редкий ответ</title><link rel="stylesheet" href="/static/style.css"></head>
+<body data-page="lobby"><main class="shell">
+<header class="top"><div class="brand">◈ РЕДКИЙ ОТВЕТ</div><span class="muted">RARE ANSWER · CO-OP</span></header>
+<section class="hero"><p class="eyebrow">ИГРА ДЛЯ 2–8 ИГРОКОВ</p><h1>Назови то,<br><em>о чём забыли все.</em></h1><p class="lead">Чем реже ответ — тем больше очков. Играйте компанией до 8 человек и открывайте шесть уровней редкости.</p></section>
+<section class="panel lobby">
+<div><h2>Создать комнату</h2><label>Ваше имя<input id="create-name" maxlength="18" placeholder="Игрок 1"></label>
+<label>Режим<select id="mode"><option value="team">Командный зачёт</option><option value="duel">Дуэль</option><option value="chain">Цепочка</option></select></label>
+<label>Количество игроков<select id="max-players"><option value="2">2 игрока</option><option value="3">3 игрока</option><option value="4">4 игрока</option><option value="5">5 игроков</option><option value="6">6 игроков</option><option value="7">7 игроков</option><option value="8">8 игроков</option></select></label><button id="create-btn" class="primary">Создать игру →</button></div>
+<div class="join"><h2>Войти в комнату</h2><label>Ваше имя<input id="join-name" maxlength="18" placeholder="Игрок 2"></label><label>Код комнаты<input id="room-code" maxlength="6" placeholder="Например, A1B2C3"></label><button id="join-btn" class="secondary">Присоединиться</button></div>
+</section>
+<section class="panel"><div class="section-head"><h2>Таблица рекордов</h2><span class="muted">ТОП-10</span></div><div id="leaderboard" class="leaderboard">Загрузка…</div></section>
+<p id="message" class="message"></p><footer>10 раундов · 15 секунд на ответ · только ваша смекалка</footer>
+</main><script src="/static/script.js"></script></body></html>
