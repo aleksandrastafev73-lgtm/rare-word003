@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Игра — Редкий ответ</title><link rel="stylesheet" href="/static/style.css"></head>
+<body data-page="game" data-room="{{ room_id }}"><main class="shell">
+<header class="top"><a class="brand" href="/">◈ РЕДКИЙ ОТВЕТ</a><span id="room-label" class="pill">КОМНАТА {{ room_id }}</span></header>
+<div id="waiting" class="panel waiting hidden"><h1>Ждём игроков…</h1><p>Когда подключатся все выбранные игроки, раунд начнётся автоматически.</p><p id="waiting-count" class="muted"></p><div id="waiting-players" class="players"></div><p>Отправьте код комнаты друзьям:</p><div class="code" id="share-code">{{ room_id }}</div><button id="copy-code" class="secondary">Скопировать код</button></div>
+<div id="game-area" class="hidden">
+<div class="game-meta"><span id="round-label">РАУНД 1 / 10</span><span id="mode-label"></span><span>КОМАНДНЫЙ СЧЁТ <b id="score">0</b></span></div>
+<div class="panel question-panel"><div class="timer-line"><div id="timer-bar"></div></div><div class="timer" id="timer">15</div><p class="eyebrow yellow" id="category">КАТЕГОРИЯ</p><h1 id="question">Загрузка вопроса…</h1><p id="instruction" class="muted"></p>
+<div class="answer-row"><input id="answer" autocomplete="off" maxlength="70" placeholder="Ваш самый редкий ответ…"><button id="send" class="primary">Ответить</button></div><div class="commands">Команды: <button data-command="/hint">/hint — подсказка</button><button data-command="/skip">/skip — пропустить</button></div><p id="game-message" class="message"></p></div>
+<div class="players" id="players"></div></div>
+<div id="results-area" class="panel hidden"><p class="eyebrow">РАУНД ЗАВЕРШЁН</p><h1 id="result-title">Результаты</h1><div id="round-details"></div><div class="result-score"><span>Очки раунда</span><b id="round-points">0</b></div><p class="muted">Общий счёт: <b id="result-total">0</b></p><button id="next-btn" class="primary hidden">Следующий раунд →</button><p id="next-wait" class="muted hidden">Ожидаем, пока создатель комнаты начнёт следующий раунд…</p></div>
+<div id="final-area" class="panel hidden"><p class="eyebrow">ИГРА ЗАВЕРШЕНА</p><h1>Отличная команда!</h1><div id="final-table"></div><h2>Итог: <span id="final-score"></span></h2><button id="again" class="primary">Играть снова</button><a class="back-link" href="/">На главную</a></div>
+<div id="disconnect" class="panel hidden"><h2>Соперник отключился</h2><p>У него есть 30 секунд, чтобы вернуться в комнату.</p></div>
+</main><script src="/static/script.js"></script></body></html>
